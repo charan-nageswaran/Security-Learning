@@ -33,7 +33,7 @@ mac_change(options.interface_name,options.new_mac_address)
 
 
 
-'''
+"""
 #code without function but with parser
 
 print("[+]Changing MAC Address for "+interface_name+" to "+new_mac_address)
@@ -45,7 +45,7 @@ subprocess.call("ifconfig "+interface_name+" down", shell=True)
 subprocess.call("ifconfig "+interface_name+" hw ether "+new_mac_address, shell=True)
 subprocess.call("ifconfig "+interface_name+" up", shell=True)
 subprocess.call("ifconfig", shell=True)
-'''
+"""
 """
 #secure version of the above code, since the user cannot perform any excess commands using the below code
 
